@@ -11,3 +11,5 @@ Website belajar bahasa Jepang lengkap untuk persiapan JLPT level N5 sampai N1.
 - Target serta catatan progres belajar
 
 Dibuat oleh **apofraem / Devan**.
+
+Owner: Devan — +62 83854842546
